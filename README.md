@@ -8,8 +8,8 @@ If you want to skip registration, you can log in using this demo account:
 
 VoyagePlanner is a feature-rich, full-stack travel planning application. It allows users to create accounts, search for destinations using the Google Maps API, and dynamically organize their upcoming trips and itineraries.
 
-# The Demo is not available due to Api key expiration
-**[Check out the Live App Here!](https://voyageplanner.vercel.app/)**
+--The Demo is not available due to Api key expiration--
+
 
 ---
 
